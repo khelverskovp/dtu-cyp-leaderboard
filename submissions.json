@@ -574,5 +574,25 @@
         "CYP3A4_pIC50_direct_inhibition": 0.5497484176524065
       }
     }
+  },
+  {
+    "issue": 22,
+    "user": "ronin-07",
+    "team": "Group 18",
+    "task": "classification",
+    "model": "Mol-JEPA + 256 MLP, dropout 0.3 and unweighted BCE",
+    "time": "2026-12-01T19:16:18+00:00",
+    "day": "2026-12-01",
+    "scores": {
+      "macro_MCC": 0.25517569738701346,
+      "per_target": {
+        "CYP2D6_is_TDI": 0.17073531766866773,
+        "CYP3A4_is_TDI": 0.3396160771053592
+      },
+      "secondary": {
+        "CYP2D6_is_TDI": 0.5863902179691654,
+        "CYP3A4_is_TDI": 0.7513249904278256
+      }
+    }
   }
 ]

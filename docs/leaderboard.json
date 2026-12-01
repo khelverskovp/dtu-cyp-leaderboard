@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27T20:45:08+00:00",
+  "updated": "2026-12-01T19:16:18+00:00",
   "regression": [
     {
       "team": "group 83",
@@ -92,6 +92,14 @@
   ],
   "classification": [
     {
+      "team": "Group 18",
+      "model": "Mol-JEPA + 256 MLP, dropout 0.3 and unweighted BCE",
+      "score": 0.25517569738701346,
+      "submitted": "2026-12-01T19:16:18+00:00",
+      "issue": 22,
+      "submissions": 2
+    },
+    {
       "team": "group 83",
       "model": "ChemBERT + morgan + rdkit, MLP 2x25",
       "score": 0.23533091602796855,
@@ -105,14 +113,6 @@
       "score": 0.2332267395690333,
       "submitted": "2026-10-16T15:29:01+00:00",
       "issue": null,
-      "submissions": 1
-    },
-    {
-      "team": "Group 18",
-      "model": "morgan_rdkit_mlp (200 epochs 5 layers)",
-      "score": 0.20588821227366,
-      "submitted": "2026-11-16T16:46:25+00:00",
-      "issue": 12,
       "submissions": 1
     },
     {
