@@ -594,5 +594,29 @@
         "CYP3A4_is_TDI": 0.7513249904278256
       }
     }
+  },
+  {
+    "issue": 23,
+    "user": "ronin-07",
+    "team": "Group 18",
+    "task": "regression",
+    "model": "Mol-JEPA+attention pooling+2 MLP readout",
+    "time": "2026-12-01T19:20:02+00:00",
+    "day": "2026-12-01",
+    "scores": {
+      "macro_ST-RAE": 0.7415053930715663,
+      "per_target": {
+        "CYP1A2_pIC50_direct_inhibition": 0.8166088928001575,
+        "CYP2C9_pIC50_direct_inhibition": 0.7312347009318749,
+        "CYP2D6_pIC50_direct_inhibition": 0.8967303393031291,
+        "CYP3A4_pIC50_direct_inhibition": 0.5214476392511036
+      },
+      "secondary": {
+        "CYP1A2_pIC50_direct_inhibition": 0.6234773657772926,
+        "CYP2C9_pIC50_direct_inhibition": 0.4661292363517588,
+        "CYP2D6_pIC50_direct_inhibition": 0.5980799385225225,
+        "CYP3A4_pIC50_direct_inhibition": 0.5942241215721925
+      }
+    }
   }
 ]
