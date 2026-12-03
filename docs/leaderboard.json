@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-01T19:20:02+00:00",
+  "updated": "2026-12-03T16:38:13+00:00",
   "regression": [
+    {
+      "team": "Group 17",
+      "model": "Baseline, Atom-JEPA and ChemBERTa-2 ensemble regression",
+      "score": 0.6723028164600052,
+      "submitted": "2026-12-03T16:38:13+00:00",
+      "issue": 24,
+      "submissions": 1
+    },
     {
       "team": "group 83",
       "model": "ChemBERT + morgan + rdkit, MLP 2x25",

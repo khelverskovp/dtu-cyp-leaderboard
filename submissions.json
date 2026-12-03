@@ -618,5 +618,29 @@
         "CYP3A4_pIC50_direct_inhibition": 0.5942241215721925
       }
     }
+  },
+  {
+    "issue": 24,
+    "user": "sindridagur",
+    "team": "Group 17",
+    "task": "regression",
+    "model": "Baseline, Atom-JEPA and ChemBERTa-2 ensemble regression",
+    "time": "2026-12-03T16:38:13+00:00",
+    "day": "2026-12-03",
+    "scores": {
+      "macro_ST-RAE": 0.6723028164600052,
+      "per_target": {
+        "CYP1A2_pIC50_direct_inhibition": 0.7271328218812102,
+        "CYP2C9_pIC50_direct_inhibition": 0.6536773353883664,
+        "CYP2D6_pIC50_direct_inhibition": 0.8885362379412494,
+        "CYP3A4_pIC50_direct_inhibition": 0.4198648706291951
+      },
+      "secondary": {
+        "CYP1A2_pIC50_direct_inhibition": 0.5864130143275109,
+        "CYP2C9_pIC50_direct_inhibition": 0.45156132489782236,
+        "CYP2D6_pIC50_direct_inhibition": 0.5931626735165166,
+        "CYP3A4_pIC50_direct_inhibition": 0.5424597387183601
+      }
+    }
   }
 ]
