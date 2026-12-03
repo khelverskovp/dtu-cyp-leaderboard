@@ -642,5 +642,25 @@
         "CYP3A4_pIC50_direct_inhibition": 0.5424597387183601
       }
     }
+  },
+  {
+    "issue": 25,
+    "user": "sindridagur",
+    "team": "Group 17",
+    "task": "classification",
+    "model": "Baseline, Atom-JEPA and ChemBERTa-2 ensemble regression",
+    "time": "2026-12-03T16:39:27+00:00",
+    "day": "2026-12-03",
+    "scores": {
+      "macro_MCC": 0.20289386718947822,
+      "per_target": {
+        "CYP2D6_is_TDI": 0.02219389434531017,
+        "CYP3A4_is_TDI": 0.38359384003364627
+      },
+      "secondary": {
+        "CYP2D6_is_TDI": 0.5525784157363105,
+        "CYP3A4_is_TDI": 0.8081131733268848
+      }
+    }
   }
 ]
