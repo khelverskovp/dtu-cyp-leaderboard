@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T16:39:27+00:00",
+  "updated": "2026-12-04T15:01:59+00:00",
   "regression": [
     {
       "team": "Group 17",
@@ -24,6 +24,14 @@
       "submitted": "2026-11-27T20:45:08+00:00",
       "issue": 21,
       "submissions": 3
+    },
+    {
+      "team": "Group 106",
+      "model": "Atom Jepa + MLP, batch size 4, 40 epochs, 10 conformers, L2-SP 1.0e-3",
+      "score": 0.7184223373313537,
+      "submitted": "2026-12-04T15:01:59+00:00",
+      "issue": 26,
+      "submissions": 1
     },
     {
       "team": "Group 6",

@@ -662,5 +662,29 @@
         "CYP3A4_is_TDI": 0.8081131733268848
       }
     }
+  },
+  {
+    "issue": 26,
+    "user": "OmarGGH",
+    "team": "Group 106",
+    "task": "regression",
+    "model": "Atom Jepa + MLP, batch size 4, 40 epochs, 10 conformers, L2-SP 1.0e-3",
+    "time": "2026-12-04T15:01:59+00:00",
+    "day": "2026-12-04",
+    "scores": {
+      "macro_ST-RAE": 0.7184223373313537,
+      "per_target": {
+        "CYP1A2_pIC50_direct_inhibition": 0.7447519483168598,
+        "CYP2C9_pIC50_direct_inhibition": 0.6912167855960005,
+        "CYP2D6_pIC50_direct_inhibition": 1.0078177204820034,
+        "CYP3A4_pIC50_direct_inhibition": 0.4299028949305516
+      },
+      "secondary": {
+        "CYP1A2_pIC50_direct_inhibition": 0.594969703672489,
+        "CYP2C9_pIC50_direct_inhibition": 0.44226037201005025,
+        "CYP2D6_pIC50_direct_inhibition": 0.6480873940900901,
+        "CYP3A4_pIC50_direct_inhibition": 0.5570168251871658
+      }
+    }
   }
 ]
