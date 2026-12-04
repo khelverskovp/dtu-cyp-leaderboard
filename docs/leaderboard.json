@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T18:43:18+00:00",
+  "updated": "2026-12-04T18:47:43+00:00",
   "regression": [
     {
       "team": "Group 17",
@@ -130,6 +130,14 @@
       "submitted": "2026-12-04T17:40:17+00:00",
       "issue": 27,
       "submissions": 2
+    },
+    {
+      "team": "Group 64",
+      "model": "Atom-JEPA + linear readout, learning rate 10e\u22125, readout learning rate 10e\u22123, batch size 8, weight decay 10e-4",
+      "score": 0.2467127825853095,
+      "submitted": "2026-12-04T18:47:43+00:00",
+      "issue": 29,
+      "submissions": 1
     },
     {
       "team": "group 83",

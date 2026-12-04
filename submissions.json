@@ -730,5 +730,25 @@
         "CYP3A4_pIC50_direct_inhibition": 0.5519719422941176
       }
     }
+  },
+  {
+    "issue": 29,
+    "user": "David-Seco-Retuerto",
+    "team": "Group 64",
+    "task": "classification",
+    "model": "Atom-JEPA + linear readout, learning rate 10e\u22125, readout learning rate 10e\u22123, batch size 8, weight decay 10e-4",
+    "time": "2026-12-04T18:47:43+00:00",
+    "day": "2026-12-04",
+    "scores": {
+      "macro_MCC": 0.2467127825853095,
+      "per_target": {
+        "CYP2D6_is_TDI": 0.15089959655573512,
+        "CYP3A4_is_TDI": 0.3425259686148838
+      },
+      "secondary": {
+        "CYP2D6_is_TDI": 0.5762892078681553,
+        "CYP3A4_is_TDI": 0.763849424661951
+      }
+    }
   }
 ]
