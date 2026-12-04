@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-04T18:47:43+00:00",
+  "updated": "2026-12-04T22:43:49+00:00",
   "regression": [
+    {
+      "team": "Group 26",
+      "model": "Atom-JEPA-Bio + MLP Readout, 3 conformers",
+      "score": 0.6601096608746028,
+      "submitted": "2026-12-04T22:43:49+00:00",
+      "issue": 30,
+      "submissions": 4
+    },
     {
       "team": "Group 17",
       "model": "Baseline, Atom-JEPA and ChemBERTa-2 ensemble regression",
@@ -16,14 +24,6 @@
       "submitted": "2026-11-23T23:18:09+00:00",
       "issue": 18,
       "submissions": 2
-    },
-    {
-      "team": "Group 26",
-      "model": "Morgan RDKit MLP",
-      "score": 0.7171134823466873,
-      "submitted": "2026-11-27T20:45:08+00:00",
-      "issue": 21,
-      "submissions": 3
     },
     {
       "team": "Group 106",
