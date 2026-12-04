@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T15:01:59+00:00",
+  "updated": "2026-12-04T17:40:17+00:00",
   "regression": [
     {
       "team": "Group 17",
@@ -116,6 +116,14 @@
       "submissions": 2
     },
     {
+      "team": "Group 26",
+      "model": "Atom-JEPA-Bio + MLP readout, 3 Training Conformers, 21 epochs",
+      "score": 0.248616910575233,
+      "submitted": "2026-12-04T17:40:17+00:00",
+      "issue": 27,
+      "submissions": 2
+    },
+    {
       "team": "group 83",
       "model": "ChemBERT + morgan + rdkit, MLP 2x25",
       "score": 0.23533091602796855,
@@ -137,14 +145,6 @@
       "score": 0.20289386718947822,
       "submitted": "2026-12-03T16:39:27+00:00",
       "issue": 25,
-      "submissions": 1
-    },
-    {
-      "team": "Group 26",
-      "model": "Morgan RDKit MLP - 50 Epochs",
-      "score": 0.19986150601941904,
-      "submitted": "2026-11-16T00:02:15+00:00",
-      "issue": 8,
       "submissions": 1
     },
     {

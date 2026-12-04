@@ -686,5 +686,25 @@
         "CYP3A4_pIC50_direct_inhibition": 0.5570168251871658
       }
     }
+  },
+  {
+    "issue": 27,
+    "user": "Valdemar1703",
+    "team": "Group 26",
+    "task": "classification",
+    "model": "Atom-JEPA-Bio + MLP readout, 3 Training Conformers, 21 epochs",
+    "time": "2026-12-04T17:40:17+00:00",
+    "day": "2026-12-04",
+    "scores": {
+      "macro_MCC": 0.248616910575233,
+      "per_target": {
+        "CYP2D6_is_TDI": 0.0781494643249396,
+        "CYP3A4_is_TDI": 0.41908435682552636
+      },
+      "secondary": {
+        "CYP2D6_is_TDI": 0.552153110047847,
+        "CYP3A4_is_TDI": 0.8181589182435565
+      }
+    }
   }
 ]
